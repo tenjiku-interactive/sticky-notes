@@ -1,4 +1,4 @@
-# Sticky Notes
+# Sticky Notes (Ubuntu)
 
 A lightweight sticky notes app for Ubuntu desktop. No sudo needed.
 
