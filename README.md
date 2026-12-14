@@ -17,5 +17,5 @@ Or download `stickynotes-portable.py` from your Git website or Jupyter file brow
 ## Notes and limits
 - Needs a graphical desktop with Python GTK (standard on Ubuntu desktop).
 - Check with `python3 -c "import gi"`.
-- Notes are saved in `~/.local/share/stickynotes` on each machine.
+- Notes are saved in the application itself on each machine.
 - Text, color and size are remembered, not screen position. 
