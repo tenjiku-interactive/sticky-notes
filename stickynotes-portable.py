@@ -16,6 +16,11 @@ CSS = "".join(
     f"window.c{i} textview text {{ background-color: {c}; color: #222; caret-color: #222; }}"
     f"window.c{i} headerbar button {{ background: {c}; color: #222; }}"
     for i, c in enumerate(COLORS))
+ICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<path d="M8 8h48v34L42 56H8z" fill="#ffd84d"/>
+<path d="M56 42H42v14z" fill="#d9a800"/>
+<path d="M17 21h30M17 30h30M17 39h18" stroke="#5c4a00" stroke-width="4" stroke-linecap="round"/>
+</svg>"""
 
 def install():
     target = os.path.expanduser("~/.local/bin/stickynotes")
