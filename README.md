@@ -4,7 +4,7 @@ A lightweight, clean, and modern sticky notes desktop application built specific
 
 ---
 
-## ✨ Features
+## Features
 
 * **Rich Text Formatting:** Customize your notes with different system fonts, font sizes (8pt–72pt), **bold**, *italics*, and interactive bulleted lists.
 * **Color Coding:** Choose from 5 pastel themes (Yellow, Pink, Green, Blue, Purple) to organize your thoughts visually.
@@ -14,7 +14,7 @@ A lightweight, clean, and modern sticky notes desktop application built specific
 
 ---
 
-## 📥 Download & Installation
+## Download & Installation
 
 You do not need Python or any coding tools installed to run this app.
 
@@ -43,9 +43,19 @@ Once installed, press the **Super (Windows) key**, search for **Sticky Notes**, 
 
 ---
 
-## 📂 Where are my notes stored?
+## Where are my notes stored?
 
 * **Saved Notes:** `~/Documents/Sticky Notes/*.note`
 * **Session & App Icon Data:** `~/.local/share/stickynotes/`
 
 ---
+
+## License & Third-Party Notices
+
+This application is licensed under the MIT License — see the LICENSE file for details.
+
+### Third-Party Libraries
+
+This project uses GTK and PyGObject, which are licensed under the GNU Lesser General Public License (LGPL) v2.1+.
+• Pre-built releases bundle unmodified GTK runtime libraries.
+• You can view the LGPL license terms at https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html and obtain the GTK source code at https://www.gtk.org/.
