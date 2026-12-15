@@ -41,6 +41,14 @@ chmod +x stickynotes
 
 Once installed, press the **Super (Windows) key**, search for **Sticky Notes**, and click to launch!
 
+
+### 4. Uninstall (Optional)
+To remove the application and its launcher icon from your system (your saved notes in `~/Documents/Sticky Notes` will remain intact):
+```bash
+stickynotes --uninstall
+```
+*(Or run `./stickynotes --uninstall` from the folder where you downloaded
+
 ---
 
 ## Where are my notes stored?
