@@ -1,21 +1,51 @@
-# Sticky Notes (Ubuntu)
+# Sticky Notes for Ubuntu
 
-A lightweight sticky notes app for Ubuntu desktop. No sudo needed.
+A lightweight, clean, and modern sticky notes desktop application built specifically for Ubuntu using GTK 3. Keep quick notes on your desktop without needing `sudo` permissions or heavy background services.
 
-## Get it
-    git clone <your-repo-url>
-    cd <repo-folder>
+---
 
-Or download `stickynotes-portable.py` from your Git website or Jupyter file browser.
+## ✨ Features
 
-## Run
-    python3 stickynotes-portable.py
+* **Rich Text Formatting:** Customize your notes with different system fonts, font sizes (8pt–72pt), **bold**, *italics*, and interactive bulleted lists.
+* **Color Coding:** Choose from 5 pastel themes (Yellow, Pink, Green, Blue, Purple) to organize your thoughts visually.
+* **Auto-Save & Session Restore:** Notes automatically save as `.note` files in `~/Documents/Sticky Notes` and reopen right where you left off.
+* **Safe Deletion:** Deleting a note safely moves it to your system Trash rather than permanently wiping it immediately.
+* **Zero Root Access Required:** Installs locally into your user directory (`~/.local/`) with full Ubuntu Application Menu integration.
 
-## Add to the app menu
-    python3 stickynotes-portable.py --install
+---
 
-## Notes and limits
-- Needs a graphical desktop with Python GTK (standard on Ubuntu desktop).
-- Check with `python3 -c "import gi"`.
-- Notes are saved in the application itself on each machine.
-- Text, color and size are remembered, not screen position. 
+## 📥 Download & Installation
+
+You do not need Python or any coding tools installed to run this app.
+
+### 1. Download the App
+1. Go to the **[Releases](../../releases)** page on the right side of this repository.
+2. Under **Assets** in the latest release, download the **`stickynotes`** executable file.
+
+### 2. Make it Executable
+Open your terminal in the folder where you downloaded the file (usually `Downloads`) and run:
+```bash
+chmod +x stickynotes
+```
+
+### 3. Run or Add to Ubuntu Applications Menu
+* **Run immediately:**
+  ```bash
+  ./stickynotes
+  ```
+* **Install to your Ubuntu App Launcher (Recommended):**
+  ```bash
+  ./stickynotes --install
+  ```
+  *(Optional: You can pass a custom icon image using `./stickynotes --install /path/icon.png`)*
+
+Once installed, press the **Super (Windows) key**, search for **Sticky Notes**, and click to launch!
+
+---
+
+## 📂 Where are my notes stored?
+
+* **Saved Notes:** `~/Documents/Sticky Notes/*.note`
+* **Session & App Icon Data:** `~/.local/share/stickynotes/`
+
+---
