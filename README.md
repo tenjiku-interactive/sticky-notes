@@ -51,6 +51,24 @@ stickynotes --uninstall
 
 ---
 
+---
+
+## Keyboard Shortcuts
+
+| Shortcut | Action |
+| :--- | :--- |
+| **`Ctrl + N`** | Create a new sticky note |
+| **`Ctrl + O`** | Open existing `.note` files |
+| **`Ctrl + S`** | Force save current note |
+| **`Ctrl + W`** | Close the active note |
+| **`Ctrl + Q`** or **`Alt + F4`** | Save all notes and quit the application |
+| **`Ctrl + B`** | Toggle **Bold** text |
+| **`Ctrl + I`** | Toggle *Italic* text |
+| **`Ctrl + +`** / **`Ctrl + -`** | Increase or decrease font size |
+| **`Shift + +`** / **`Shift + -`** | Resize only highlighted/selected text |
+
+---
+
 ## Where are my notes stored?
 
 * **Saved Notes:** `~/Documents/Sticky Notes/*.note`
