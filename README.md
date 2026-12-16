@@ -20,7 +20,9 @@ You do not need Python or any coding tools installed to run this app.
 
 ### 1. Download the App
 1. Go to the **[Releases](../../releases)** page on the right side of this repository.
-2. Under **Assets** in the latest release, download the **`stickynotes`** executable file.
+2. Under **Assets** in the latest release, download the **latest** binary.
+3. Download the **`stickynotes`** executable file.
+
 
 ### 2. Make it Executable
 Open your terminal in the folder where you downloaded the file (usually `Downloads`) and run:
@@ -41,7 +43,6 @@ chmod +x stickynotes
 
 Once installed, press the **Super (Windows) key**, search for **Sticky Notes**, and click to launch!
 
-
 ### 4. Uninstall (Optional)
 To remove the application and its launcher icon from your system (your saved notes in `~/Documents/Sticky Notes` will remain intact):
 ```bash
@@ -49,11 +50,10 @@ stickynotes --uninstall
 ```
 *(Or run `./stickynotes --uninstall` from the folder where you downloaded
 
----
 
 ---
-
 ## Keyboard Shortcuts
+---
 
 | Shortcut | Action |
 | :--- | :--- |
